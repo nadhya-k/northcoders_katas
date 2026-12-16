@@ -7,6 +7,10 @@ def sum_digits(nums):
 
     return total
 
-a = sum_digits(4.3)
-print(a)
+
+def test_float_input():
+    assert sum_digits(4.3) == 7
+
+def test_integer_input():
+    assert sum_digits(21) == 3
 

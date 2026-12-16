@@ -8,6 +8,9 @@ def sum_args(*args):
         return total
 
 
-print(sum_args(2,3,4))
+print(sum_args(2, 3, 4))
 
+
+def test_zero_arguments():
+    assert sum_args() == 0
 

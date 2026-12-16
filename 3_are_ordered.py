@@ -8,7 +8,13 @@ def are_ordered(list_nums):
         else:
             return False
         
-  
-a = are_ordered([1, 2, 9])
-print(a)
 
+
+def test_input_empty_list():
+    assert are_ordered([]) == False
+
+def test_input_list_is_ordered():
+    assert are_ordered([1, 2, 9]) == True
+
+def test_input_list_is_not_ordered():
+    assert are_ordered([3, 7, 1, 5]) == False
