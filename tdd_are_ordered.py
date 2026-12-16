@@ -16,17 +16,3 @@ def test_if_ordered_return_true():
 
 
 #pytest tdd_are_ordered.py
-
-
-
-#Write a function called are_ordered that takes a list of numbers and returns True if all the numbers are in ascending order, and False if they are not.
-
-#An empty list should also return False.
-#Example
-
-#are_ordered([1, 2, 5, 8])
-#  --> True
-#are_ordered([1, 5, 2, 8])
-#  --> False
-#are_ordered([])
-#  --> False
