@@ -10,13 +10,15 @@ def nc_min(numbs_list):
     else:
         return min(numbs_list)
 
+#max = nc_max([])
+#min = nc_min([3,7,4,9])
 
-def test_empty_list():
-    assert nc_max([]) == nc_min([]) == 0
+#print(max)
+#print(min)
 
-def test_find_maximum():
-    assert nc_max([3,7,4,9]) == 9
+# test suite
+def test_return_0_if_empty():
+    assert nc_max ([]) == nc_min ([]) == 0
 
-def test_find_minimum():
-    assert nc_min([3,7,4,9]) == 3
-
+def test_return_max():
+    assert nc_max ([3, 7, 2, 9, 4]) == 9

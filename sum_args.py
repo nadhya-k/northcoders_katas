@@ -11,6 +11,5 @@ def sum_args(*args):
 print(sum_args(2, 3, 4))
 
 
-def test_zero_arguments():
+def test_no_args_returns_0():
     assert sum_args() == 0
-
