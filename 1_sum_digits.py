@@ -10,3 +10,10 @@ def sum_digits(nums):
 a = sum_digits(4.3)
 print(a)
 
+
+# test suite
+def test_float_input():
+    assert sum_digits(4.3) ==7
+
+def test_float_input():
+    assert sum_digits(21) ==3
